@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>واجهة منصة تعلّم القرآن بـ ASP.NET Web API | أحمد قطان</title>
+<meta name="description" content="واجهة REST لمنصة تعلّم القرآن مبنية بـ ASP.NET Web API وEntity Framework Core وLINQ وAutoMapper وRepository Pattern ومصادقة JWT مع رموز التحديث.">
+<meta name="author" content="Ahmad Safwan Kattan">
+<meta name="theme-color" content="#0b110e">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://ahmad-kattan.github.io/ar/projects/quran-platform/">
+<link rel="alternate" hreflang="en" href="https://ahmad-kattan.github.io/projects/quran-platform/"><link rel="alternate" hreflang="ar" href="https://ahmad-kattan.github.io/ar/projects/quran-platform/"><link rel="alternate" hreflang="x-default" href="https://ahmad-kattan.github.io/projects/quran-platform/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmad Safwan Kattan">
+<meta property="og:title" content="واجهة منصة تعلّم القرآن بـ ASP.NET Web API | أحمد قطان">
+<meta property="og:description" content="واجهة REST لمنصة تعلّم القرآن مبنية بـ ASP.NET Web API وEntity Framework Core وLINQ وAutoMapper وRepository Pattern ومصادقة JWT مع رموز التحديث.">
+<meta property="og:url" content="https://ahmad-kattan.github.io/ar/projects/quran-platform/">
+<meta property="og:image" content="https://ahmad-kattan.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR"><meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="واجهة منصة تعلّم القرآن بـ ASP.NET Web API | أحمد قطان"><meta name="twitter:description" content="واجهة REST لمنصة تعلّم القرآن مبنية بـ ASP.NET Web API وEntity Framework Core وLINQ وAutoMapper وRepository Pattern ومصادقة JWT مع رموز التحديث."><meta name="twitter:image" content="https://ahmad-kattan.github.io/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b110e'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%2335d49a'/%3E%3C/svg%3E">
+<script>document.documentElement.className='js';try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://ahmad-kattan.github.io/ar/"}, {"@type": "ListItem", "position": 2, "name": "Quran Learning Platform", "item": "https://ahmad-kattan.github.io/ar/projects/quran-platform/"}]}, {"@type": "CreativeWork", "name": "Quran Learning Platform", "description": "A scalable, secure REST API for an interactive Quran learning platform.", "url": "https://ahmad-kattan.github.io/ar/projects/quran-platform/", "inLanguage": "ar", "author": {"@id": "https://ahmad-kattan.github.io/#person"}, "keywords": "ASP.NET Web API, Entity Framework Core, LINQ, JWT, AutoMapper"}, {"@type": "Person", "@id": "https://ahmad-kattan.github.io/#person", "name": "Ahmad Safwan Kattan", "alternateName": ["Ahmad Kattan", "أحمد صفوان قطان", "أحمد قطان"], "url": "https://ahmad-kattan.github.io/", "image": "https://ahmad-kattan.github.io/assets/ahmad-kattan.jpg", "email": "ahmadkattan624@gmail.com", "jobTitle": "Backend Developer", "description": "Backend developer from Aleppo, Syria, building REST APIs with .NET and NestJS.", "address": {"@type": "PostalAddress", "addressLocality": "Aleppo", "addressCountry": "SY"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Aleppo"}, "knowsAbout": ["ASP.NET Web API", "NestJS", "TypeScript", "C#", "PostgreSQL", "SQL Server", "MongoDB", "Entity Framework Core", "Prisma ORM", "REST API", "JWT authentication"], "sameAs": ["https://github.com/ahmad-kattan", "https://www.linkedin.com/in/ahmad-kattan-a54b7a401"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="../../../ar/"><i></i><span>أحمد قطان</span></a>
+ <nav aria-label="القائمة الرئيسية"><a href="../../../ar/#about">نبذة عني</a><a href="../../../ar/#projects">المشاريع</a><a href="../../../ar/#skills">المهارات</a><a href="../../../ar/#faq">أسئلة شائعة</a><a href="../../../ar/#contact">تواصل</a></nav>
+ <div class="tools"><a class="btn-i" href="../../../projects/quran-platform/" hreflang="en" lang="en">English</a><button class="btn-i" id="theme" aria-label="تبديل المظهر">☀</button></div>
+</div></header>
+<main><article class="case"><div class="wrap">
+ <nav class="crumbs" aria-label="مسار الصفحة"><a href="../../../ar/">الرئيسية</a> / <a href="../../../ar/#projects">المشاريع</a> / <span>Quran Learning Platform</span></nav>
+ <h1>Quran Learning Platform</h1>
+ <div class="pj-head"><span>ASP.NET Web API</span><span>Entity Framework Core</span><span>LINQ</span><span>JWT</span><span>AutoMapper</span></div><p class="lead">واجهة REST قابلة للتوسع وآمنة لمنصة تفاعلية لتعلّم القرآن الكريم.</p>
+ <div class="hl"><strong>أبرز ما فيه:</strong> بنية نظيفة متعددة الطبقات: Controllers وServices وRepositories.</div>
+ <h2>ما أنجزته</h2>
+ <ul class="ticks"><li>بنية نظيفة تفصل المسؤوليات فصلًا واضحًا.</li><li>Entity Framework Core بمنهج Code First مع استعلامات LINQ وعمليات الترحيل (Migrations).</li><li>تصميم كائنات DTO باستخدام AutoMapper لنقل بيانات فعّال وآمن.</li><li>تطبيق Repository Pattern لجعل الوصول إلى البيانات قابلًا للصيانة والاختبار.</li><li>مصادقة JWT مع رموز التحديث لإدارة آمنة للجلسات.</li><li>ترقيم وتصفية وفرز لمعالجة متقدمة للبيانات.</li></ul>
+ <div class="cta" style="margin-top:34px"><a class="btn g" href="../../../ar/#projects">كل المشاريع</a><a class="btn g" href="../../../ar/#contact">تواصل معي</a></div>
+ <h2 style="margin-top:56px">مشاريع أخرى</h2><div class="pcards"><a class="pc rv" href="../../../ar/projects/freelancehub/"><h3>FreelanceHub</h3><p>واجهة برمجية لمنصة عمل حر تربط أصحاب المشاريع بالمستقلين، وتحمي الطرفين بنظام ضمان مالي (Escrow): يُحجز المبلغ عند قبول العرض، ولا يصل إلى المستقل إلا بعد موافقة العميل على التسليم.</p><div class="pj-head"><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma ORM</span></div><span class="go">اقرأ تفاصيل المشروع ←</span></a><a class="pc rv" href="../../../ar/projects/sanad-youth/"><h3>Sanad Youth</h3><p>واجهة برمجية لإدارة البرامج الشبابية والمشرفين وطلبات التقديم من الطلاب.</p><div class="pj-head"><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma ORM</span></div><span class="go">اقرأ تفاصيل المشروع ←</span></a><a class="pc rv" href="../../../ar/projects/patient-management/"><h3>Patient Management</h3><p>واجهة REST لإدارة سجلات المرضى وجداول الأطباء والمواعيد.</p><div class="pj-head"><span>ASP.NET Web API</span><span>Entity Framework Core</span><span>LINQ</span></div><span class="go">اقرأ تفاصيل المشروع ←</span></a></div>
+</div></article></main>
+<footer><div class="wrap"><div class="flinks"><a href="../../../ar/projects/freelancehub/">FreelanceHub</a><a href="../../../ar/projects/sanad-youth/">Sanad Youth</a><a href="../../../ar/projects/quran-platform/">Quran Learning Platform</a><a href="../../../ar/projects/patient-management/">Patient Management</a><a href="https://github.com/ahmad-kattan" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ahmad-kattan-a54b7a401" target="_blank" rel="noopener">LinkedIn</a></div>
+<p>© 2026 أحمد صفوان قطان · حلب، سوريا</p></div></footer>
+<script src="../../../assets/app.js" defer></script>
+</body></html>

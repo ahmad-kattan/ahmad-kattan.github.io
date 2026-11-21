@@ -1,0 +1,18 @@
+# Ahmad Safwan Kattan
+
+> Backend developer from Aleppo, Syria. Informatics Engineering graduate (University of Aleppo, 2022-2026). Builds REST APIs with .NET (ASP.NET Web API, Entity Framework Core) and NestJS (TypeScript, Prisma). Open to backend developer roles.
+
+## Projects
+- [FreelanceHub](https://ahmad-kattan.github.io/projects/freelancehub/): freelance marketplace API with wallet, escrow, 10% commission, JWT refresh token rotation and Prisma transactions. Source: https://github.com/ahmad-kattan/Freelance-Hub
+- [Sanad Youth](https://ahmad-kattan.github.io/projects/sanad-youth/): youth programs API with role-based access, seat management in transactions, notifications and secure uploads.
+- [Quran Learning Platform](https://ahmad-kattan.github.io/projects/quran-platform/): ASP.NET Web API with clean architecture, EF Core, AutoMapper and JWT.
+- [Patient Management](https://ahmad-kattan.github.io/projects/patient-management/): ASP.NET Web API for patients, doctors, appointments and medical records.
+
+## Contact
+- Email: ahmadkattan624@gmail.com
+- GitHub: https://github.com/ahmad-kattan
+- LinkedIn: https://www.linkedin.com/in/ahmad-kattan-a54b7a401
+
+## Pages
+- English: https://ahmad-kattan.github.io/
+- Arabic: https://ahmad-kattan.github.io/ar/

@@ -159,3 +159,12 @@ html:not(.js) .rv{opacity:1;transform:none}
  .hero{padding-top:28px}.crumbs{padding-top:24px}.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}
 }
 nav.crumbs{display:block!important;overflow:visible}nav.crumbs a{padding:0;background:none;display:inline;color:var(--muted)}nav.crumbs a:hover{background:none;color:var(--acc)}
+
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.flow span{padding:7px 16px;border-radius:99px;border:1px solid var(--acc);color:var(--acc);font-size:.85rem;font-weight:600;letter-spacing:.02em}
+.flow span:not(:last-child)::after{content:"\2192";margin-inline-start:12px;color:var(--muted)}
+.tblw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.tbl{width:100%;border-collapse:collapse;min-width:560px}
+.tbl th,.tbl td{padding:14px 18px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl thead th{color:var(--acc);font-size:.85rem}.tbl tbody th{font-weight:600}.tbl td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}.tbl td:last-child{color:var(--muted)}

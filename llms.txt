@@ -4,6 +4,7 @@
 
 ## Projects
 - [FreelanceHub](https://ahmad-kattan.github.io/projects/freelancehub/): freelance marketplace API with wallet, escrow, 10% commission, JWT refresh token rotation and Prisma transactions. Source: https://github.com/ahmad-kattan/Freelance-Hub
+- [Event Decoration Rental](https://ahmad-kattan.github.io/projects/event-decoration-rental/): rental backend with stock locking, wallet ledger, booking state machine, insurance, late fees and identity verification. Source: https://github.com/ahmad-kattan/event-decoration-rental
 - [Sanad Youth](https://ahmad-kattan.github.io/projects/sanad-youth/): youth programs API with role-based access, seat management in transactions, notifications and secure uploads.
 - [Quran Learning Platform](https://ahmad-kattan.github.io/projects/quran-platform/): ASP.NET Web API with clean architecture, EF Core, AutoMapper and JWT.
 - [Patient Management](https://ahmad-kattan.github.io/projects/patient-management/): ASP.NET Web API for patients, doctors, appointments and medical records.
